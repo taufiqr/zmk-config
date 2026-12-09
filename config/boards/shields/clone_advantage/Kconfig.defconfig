@@ -1,7 +1,7 @@
 # Copyright (c) 2020 The ZMK Contributors
 # SPDX-License-Identifier: MIT
 
-if SHIELD_ClONE_ADVANTAGE_DONGLE
+if SHIELD_CLONE_ADVANTAGE_DONGLE
 
 config ZMK_KEYBOARD_NAME
 	default "clone advantage"
@@ -9,9 +9,28 @@ config ZMK_KEYBOARD_NAME
 config ZMK_SPLIT_ROLE_CENTRAL
 	default y
 
+config ZMK_SPLIT
+	default y
+
+config ZMK_SPLIT_BLE_CENTRAL_PERIPHERALS
+	default 2
+
+# peripherals (2) + BT profiles (5)
+config BT_MAX_CONN
+	default 7
+
+config BT_MAX_PAIRED
+	default 7
+
+config ZMK_POINTING
+	default y
+
+config ZMK_POINTING_SMOOTH_SCROLLING
+	default n
+
 endif
 
-if SHIELD_ClONE_ADVANTAGE_LEFT || SHIELD_ClONE_ADVANTAGE_RIGHT || SHIELD_ClONE_ADVANTAGE_DONGLE 
+if SHIELD_CLONE_ADVANTAGE_LEFT || SHIELD_CLONE_ADVANTAGE_RIGHT
 
 config ZMK_SPLIT
 	default y

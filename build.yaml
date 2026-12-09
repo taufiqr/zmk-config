@@ -15,22 +15,37 @@
 include:
   # - board: nice_nano//zmk
   #   shield: mov
-  - board: xiao_ble//zmk
-    shield: charybdis_dongle
+  # - board: xiao_ble//zmk
+  #   shield: charybdis_dongle
+  #   snippet: studio-rpc-usb-uart
+  # - board: nice_nano//zmk
+  #   shield: charybdis_left
+  #   cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+  # - board: nice_nano//zmk
+  #   shield: charybdis_right
+  #   cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+  - board: nice_nano//zmk
+    shield: clone_advantage_dongle
     snippet: studio-rpc-usb-uart
   - board: nice_nano//zmk
-    shield: charybdis_left
+    shield: clone_advantage_left
     cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
   - board: nice_nano//zmk
-    shield: charybdis_right
+    shield: clone_advantage_right
     cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+  - board: nice_nano//zmk
+    shield: clone_advantage_dongle
+    snippet: studio-rpc-usb-uart
+  - board: nice_nano//zmk
+    shield: clone_advantage_left
+    cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+  - board: nice_nano//zmk
+    shield: clone_advantage_right
+    cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+  - board: nice_nano//zmk
+    shield: settings_reset
   # - board: xiao_ble//zmk
-  #   shield: clone_advantage_dongle
-  #   snippet: studio-rpc-usb-uart
-  - board: nice_nano//zmk
-    shield: settings_reset
-  - board: xiao_ble//zmk
-    shield: settings_reset
+  #   shield: settings_reset
 #   - board: xiao_ble//zmk
 #     shield: settings_reset
 # include:

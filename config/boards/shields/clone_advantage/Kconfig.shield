@@ -1,11 +1,11 @@
 # Copyright (c) 2020 Pete Johanson
 # SPDX-License-Identifier: MIT
 
-config SHIELD_ClONE_ADVANTAGE_LEFT
+config SHIELD_CLONE_ADVANTAGE_LEFT
 	def_bool $(shields_list_contains,clone_advantage_left)
 
-config SHIELD_ClONE_ADVANTAGE_RIGHT
+config SHIELD_CLONE_ADVANTAGE_RIGHT
 	def_bool $(shields_list_contains,clone_advantage_right)
 
-config SHIELD_ClONE_ADVANTAGE_DONGLE
+config SHIELD_CLONE_ADVANTAGE_DONGLE
 	def_bool $(shields_list_contains,clone_advantage_dongle)
